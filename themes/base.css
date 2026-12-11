@@ -26,11 +26,10 @@ ul, ol { list-style: none; }
 .site-notes { margin-top: var(--gap); font-size: 0.86em; }
 .site-notes li { margin-bottom: 0.25em; }
 
-/* Filler: takes all leftover height; ruled for handwriting. */
+/* Filler: takes all leftover height, left blank for handwriting. */
 .notes-box { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
              margin-top: var(--gap); }
-.notes-box .lines { flex: 1; background: linear-gradient(to bottom, transparent calc(100% - 0.55mm), #888 calc(100% - 0.55mm), #888 calc(100% - 0.3mm), transparent calc(100% - 0.3mm))
-    0 0 / 100% 7.5mm repeat-y; /* clear 0.3mm under each line, so no sliver shows above the box */ }
+.notes-box .lines { flex: 1; } /* blank space for handwriting (no ruled lines) */
 .notes-box.empty { visibility: hidden; }
 
 .source { display: flex; gap: 4mm; justify-content: space-between; font-size: 6.5pt; line-height: 1.2;
@@ -54,6 +53,6 @@ ul, ol { list-style: none; }
 /* 3 ingredient columns, switched on by the fitter (fitInPage) when it saves space. */
 .sheet.ing3 .ingredients ul { column-count: 3; column-gap: 4mm; }
 
-/* When the recipe's own notes are printed, the ruled box continues under their "Notes" heading. */
+/* When the recipe's own notes are printed, the blank space continues under their "Notes" heading. */
 .site-notes + .notes-box { margin-top: 0; }
 .site-notes + .notes-box > h2 { display: none; }

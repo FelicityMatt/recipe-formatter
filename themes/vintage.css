@@ -34,8 +34,6 @@
   letter-spacing: var(--label-track); font-size: 0.9em; margin-bottom: 0.5mm; }
 .theme-vintage .method li { padding-left: 2em; }
 .theme-vintage .method li::before { content: attr(data-n) '.'; font-family: var(--step-font); }
-.theme-vintage .notes-box .lines { background: linear-gradient(to bottom, transparent calc(100% - 0.55mm), #000 calc(100% - 0.55mm), #000 calc(100% - 0.3mm), transparent calc(100% - 0.3mm))
-    0 0 / 100% 7.5mm repeat-y; /* clear 0.3mm under each line, so no sliver shows above the box */ opacity: 0.35; }
 .theme-vintage .source { text-align: center; font-family: var(--label-font); }
 .theme-vintage .cont-head { border-bottom: 0.25mm dashed #000; }
 .theme-vintage .cont-head .cont-title { font: italic 600 15pt/1.1 'Fraunces Variable', serif; font-variation-settings: 'SOFT' 100, 'WONK' 1; }

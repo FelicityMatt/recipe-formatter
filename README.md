@@ -81,7 +81,7 @@ Rodriguez, CC0 (public domain), via Wikimedia Commons.
    long ingredient lists (8+ lines) try 3 columns before the text gets smaller, and text size wins over photo size
    (the photo drops to its minimum before the text shrinks further, then grows back into spare room). Otherwise the
    recipe flows onto continuation pages: a slim "continued" header, step numbers carry on, and nothing is cut mid-line.
-   The site's own notes and a ruled "Notes" box only fill spare room on the last page. If a last page would be under
+   The site's own notes and a blank "Notes" space only fill spare room on the last page. If a last page would be under
    30% full, 8.5pt is tried to save the page. Multi-page recipes always use 3 ingredient columns.
 4. **Render** (`lib/render.js`): headless Chrome prints straight to PDF with a CSS page size, with no print dialog, so
    the size is exact.
