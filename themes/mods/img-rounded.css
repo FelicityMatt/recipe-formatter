@@ -1,0 +1,3 @@
+/* Landscape rounded rectangle. */
+.mod-img-rounded .photo img { height: clamp(26mm, var(--img), 46mm); width: calc(clamp(26mm, var(--img), 46mm) * 1.45);
+  border-radius: 3mm; outline: none; border: 0.35mm solid #000; }

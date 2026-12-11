@@ -1,0 +1,103 @@
+{
+  "title": "Fluffy Pancakes with Berries",
+  "description": "Thick, soft pancakes for a slow weekend breakfast.",
+  "image": "pancakes.jpg",
+  "source": {
+    "url": null,
+    "site": "Recipe Formatter",
+    "author": "Example recipe"
+  },
+  "yield": "8 pancakes (serves 3 to 4)",
+  "times": {
+    "prep": "10 mins",
+    "cook": "20 mins",
+    "total": "30 mins"
+  },
+  "ingredients": [
+    {
+      "name": "Batter",
+      "items": [
+        {
+          "amount": "1 1/2 cups (225g)",
+          "name": "plain flour",
+          "note": null
+        },
+        {
+          "amount": "2 tsp",
+          "name": "baking powder",
+          "note": null
+        },
+        {
+          "amount": "2 tbsp",
+          "name": "caster sugar",
+          "note": null
+        },
+        {
+          "amount": "1/4 tsp",
+          "name": "salt",
+          "note": null
+        },
+        {
+          "amount": "1 1/4 cups (310ml)",
+          "name": "milk",
+          "note": "at room temperature"
+        },
+        {
+          "amount": "1",
+          "name": "egg",
+          "note": null
+        },
+        {
+          "amount": "40g",
+          "name": "butter",
+          "note": "melted, plus extra for the pan"
+        },
+        {
+          "amount": "1 tsp",
+          "name": "vanilla extract",
+          "note": null
+        }
+      ]
+    },
+    {
+      "name": "To serve",
+      "items": [
+        {
+          "amount": "1 cup",
+          "name": "strawberries",
+          "note": "hulled and chopped"
+        },
+        {
+          "amount": "1/2 cup",
+          "name": "blueberries",
+          "note": null
+        },
+        {
+          "amount": null,
+          "name": "Maple syrup",
+          "note": "for drizzling"
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "name": null,
+      "steps": [
+        "Whisk the flour, baking powder, sugar and salt together in a large bowl and make a well in the centre.",
+        "In a jug, whisk the milk, egg, melted butter and vanilla until combined.",
+        "Pour the wet ingredients into the well and stir gently with a fork until just combined. A few small lumps are fine; overmixing makes tough pancakes.",
+        "Leave the batter to rest for 5 minutes while the pan heats. It will thicken and turn slightly bubbly.",
+        "Heat a large non-stick frying pan over medium-low heat and brush with a little butter.",
+        "Pour 1/4 cup of batter per pancake into the pan, leaving room between them. Cook for 2 to 3 minutes, until bubbles form on the surface and the edges look set.",
+        "Flip and cook for another 1 to 2 minutes, until golden and cooked through. Keep warm in a low oven while you cook the rest.",
+        "Stack the pancakes, top with the berries and drizzle with maple syrup."
+      ]
+    }
+  ],
+  "notes": [
+    "For thicker pancakes, use 1 cup (250ml) of milk.",
+    "Cooked pancakes freeze well. Reheat them in a toaster."
+  ],
+  "warnings": []
+}

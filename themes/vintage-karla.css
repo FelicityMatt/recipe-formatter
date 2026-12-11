@@ -1,0 +1,4 @@
+/* Karla: friendly grotesque sans, vintage frame + clean modern text. */
+@import url('../node_modules/@fontsource-variable/karla/index.css');
+.theme-vintage-karla { --body-font: 'Karla Variable', sans-serif; --body-scale: 0.97; --body-lh: 1.30;
+  --label-font: 'Karla Variable', sans-serif; --label-track: 0.14em; --amt-weight: 700; }

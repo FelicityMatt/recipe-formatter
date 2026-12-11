@@ -1,0 +1,4 @@
+/* One thin line close to the edge; less padding. */
+.mod-frame-single { padding: 9.5mm 9.5mm 6.5mm; }
+.mod-frame-single::before { inset: 4mm; border-width: 0.3mm; }
+.mod-frame-single::after { display: none; }

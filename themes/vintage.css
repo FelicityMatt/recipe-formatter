@@ -1,0 +1,43 @@
+/* Vintage recipe card: framed page, italic display title, round photo.
+   Body/label fonts are variables so variants (vintage-*.css) can swap them. */
+@import url('../node_modules/@fontsource-variable/fraunces/full-italic.css');
+@import url('../node_modules/@fontsource/courier-prime/400.css');
+@import url('../node_modules/@fontsource/courier-prime/700.css');
+
+.theme-vintage {
+  --body-font: 'Courier Prime', monospace; --body-scale: 0.9; --body-lh: 1.32;
+  --label-font: 'Courier Prime', monospace; --label-case: uppercase; --label-track: 0.1em;
+  --amt-weight: 700; --step-font: var(--body-font);
+  font-family: var(--body-font); font-size: calc(var(--fs) * var(--body-scale)); line-height: var(--body-lh);
+  padding: 8.5mm 8.5mm 7mm; } /* frame 3mm from the trim, ~4mm gap to the text */
+.theme-vintage::before { content: ''; position: absolute; inset: 3mm; border: 0.5mm solid #000; pointer-events: none; }
+.theme-vintage::after  { content: ''; position: absolute; inset: 4.2mm; border: 0.2mm solid #000; pointer-events: none; }
+.theme-vintage .top { display: grid; grid-template-columns: 1fr auto; column-gap: 5mm; align-items: center; }
+.theme-vintage .photo img { width: clamp(30mm, var(--img), 50mm); height: clamp(30mm, var(--img), 50mm); border-radius: 50%;
+  border: 0.5mm solid #000; outline: 0.2mm solid #000; outline-offset: 1mm; }
+.theme-vintage .kicker { font: 400 8pt/1 var(--label-font); letter-spacing: 0.3em; text-transform: uppercase; }
+.theme-vintage .title { font: italic 600 25pt/1.05 'Fraunces Variable', serif; font-variation-settings: 'SOFT' 100, 'WONK' 1;
+  margin: 2mm 0 3mm; text-wrap: balance; }
+.theme-vintage .meta { display: flex; flex-wrap: wrap; gap: 1mm 4mm; font: 8.5pt/1.4 var(--label-font);
+  border-top: 0.25mm dashed #000; padding-top: 1.5mm; }
+.theme-vintage .meta .k { text-transform: var(--label-case); letter-spacing: var(--label-track); font-weight: 700; }
+.theme-vintage .body { display: block; }
+.theme-vintage .ingredients ul { column-count: 2; column-gap: 6mm; }
+.theme-vintage .ingredients li { padding-left: 1.2em; text-indent: -1.2em; }
+.theme-vintage .ingredients li::before { content: '— '; }
+.theme-vintage .ingredients .amt { font-weight: var(--amt-weight); }
+.theme-vintage .method { margin-top: var(--gap); }
+.theme-vintage h2 { font: italic 600 1.45em/1.1 'Fraunces Variable', serif; margin-bottom: 1.5mm;
+  display: flex; align-items: center; gap: 3mm; }
+.theme-vintage h2::after { content: ''; flex: 1; border-top: 0.25mm solid #000; }
+.theme-vintage h3 { font-family: var(--label-font); font-weight: 700; text-transform: var(--label-case);
+  letter-spacing: var(--label-track); font-size: 0.9em; margin-bottom: 0.5mm; }
+.theme-vintage .method li { padding-left: 2em; }
+.theme-vintage .method li::before { content: attr(data-n) '.'; font-family: var(--step-font); }
+.theme-vintage .notes-box .lines { background: repeating-linear-gradient(to bottom,
+  transparent 0, transparent calc(7.5mm - 0.25mm), #000 calc(7.5mm - 0.25mm), #000 7.5mm); opacity: 0.35; }
+.theme-vintage .source { text-align: center; font-family: var(--label-font); }
+.theme-vintage .cont-head { border-bottom: 0.25mm dashed #000; }
+.theme-vintage .cont-head .cont-title { font: italic 600 15pt/1.1 'Fraunces Variable', serif; font-variation-settings: 'SOFT' 100, 'WONK' 1; }
+.theme-vintage .cont-head .cont-label { font-family: var(--label-font); }
+.theme-vintage h2 .cont-tag { font-family: var(--label-font); font-style: normal; font-size: 0.5em; }

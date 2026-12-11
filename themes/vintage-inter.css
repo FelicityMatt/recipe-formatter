@@ -1,0 +1,5 @@
+/* Inter (the modern theme's font) inside the vintage layout: the closest bridge between the two you liked. */
+@import url('../node_modules/@fontsource-variable/inter/index.css');
+.theme-vintage-inter { --body-font: 'Inter Variable', sans-serif; --body-scale: 0.9; --body-lh: 1.4;
+  --label-font: 'Inter Variable', sans-serif; --label-track: 0.14em; --amt-weight: 650; }
+.theme-vintage-inter .meta { font-size: 8pt; }

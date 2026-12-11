@@ -1,0 +1,6 @@
+/* Crimson Pro: elegant old-style book serif, fits a lot. Labels in small caps, no typewriter. */
+@import url('../node_modules/@fontsource-variable/crimson-pro/wght.css');
+@import url('../node_modules/@fontsource-variable/crimson-pro/wght-italic.css');
+.theme-vintage-crimson { --body-font: 'Crimson Pro Variable', serif; --body-scale: 1.08; --body-lh: 1.3;
+  --label-font: 'Crimson Pro Variable', serif; --label-track: 0.12em; --amt-weight: 650; }
+.theme-vintage-crimson .meta { font-size: 9.5pt; }

@@ -1,0 +1,13 @@
+/* Tighter spacing everywhere (line height, gaps, headings). */
+.mod-dense { --body-lh: 1.26; --gap: 2.6mm; }
+.mod-dense .title { font-size: 22pt; margin: 1.2mm 0 2mm; }
+.mod-dense .kicker { font-size: 7pt; }
+.mod-dense .meta { padding-top: 1mm; }
+.mod-dense h2 { font-size: 1.25em; margin-bottom: 0.8mm; }
+.mod-dense h3 { margin-bottom: 0.2mm; }
+.mod-dense .group + .group { margin-top: 0.4em; }
+.mod-dense .ingredients li { padding: 0.04em 0; }
+.mod-dense .method li { margin-bottom: 0.22em; }
+.mod-dense .notes-box { margin-top: 3mm; }
+.mod-dense .source { padding-top: 1.5mm; }
+.mod-dense .cont-head { padding-bottom: 1.2mm; }

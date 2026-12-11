@@ -1,0 +1,2 @@
+/* Small round photo. */
+.mod-img-small .photo img { width: clamp(22mm, var(--img), 32mm); height: clamp(22mm, var(--img), 32mm); }

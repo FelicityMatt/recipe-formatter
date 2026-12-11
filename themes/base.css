@@ -1,0 +1,58 @@
+/* Shared page structure. Themes only restyle; the fitter drives --fs and --img. */
+*, *::before, *::after { box-sizing: border-box; }
+.sheet {
+  --fs: 10.5pt; --img: 52mm; --gap: 5mm; --rule: #000;
+  position: relative;
+  padding: 12mm 12mm 8mm;
+  display: flex; flex-direction: column;
+  font-size: var(--fs); line-height: 1.38; color: #000;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.top, .body, .site-notes, .source { flex: none; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+
+.photo img { display: block; width: 100%; height: var(--img); object-fit: cover;
+             /* photo stays in colour; everything else on the page is black/white */ }
+
+.body { display: grid; grid-template-columns: 37% 1fr; column-gap: 6mm; margin-top: var(--gap); }
+.group + .group { margin-top: 0.7em; }
+.ingredients li { padding: 0.12em 0; break-inside: avoid; }
+.ingredients .amt { font-weight: 700; }
+.ingredients .note { opacity: 0.75; }
+.method li { position: relative; padding-left: 1.7em; margin-bottom: 0.45em; }
+.method li::before { content: attr(data-n); position: absolute; left: 0; top: 0; font-weight: 700; }
+
+.site-notes { margin-top: var(--gap); font-size: 0.86em; }
+.site-notes li { margin-bottom: 0.25em; }
+
+/* Filler: takes all leftover height; ruled for handwriting. */
+.notes-box { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
+             margin-top: var(--gap); }
+.notes-box .lines { flex: 1; background: repeating-linear-gradient(to bottom,
+  transparent 0, transparent calc(7.5mm - 0.25mm), #888 calc(7.5mm - 0.25mm), #888 7.5mm); }
+.notes-box.empty { visibility: hidden; }
+
+.source { display: flex; gap: 4mm; justify-content: space-between; font-size: 6.5pt; line-height: 1.2;
+          margin-top: auto; padding-top: 2.5mm; opacity: 0.7; white-space: nowrap; }
+.source .credit { overflow: hidden; text-overflow: ellipsis; }
+
+/* Two-column body: a section alone on a continuation page spans both columns. */
+.body > section:only-child { grid-column: 1 / -1; }
+
+/* Continuation pages */
+.cont-head { flex: none; display: flex; align-items: baseline; justify-content: space-between; gap: 4mm;
+  border-bottom: 0.4mm solid #000; padding-bottom: 2mm; }
+.cont-head .cont-title { font-weight: 700; font-size: 12pt; line-height: 1.1; }
+.cont-head .cont-label, .cont-tag { font-size: 0.72em; font-weight: 400; font-style: italic; letter-spacing: 0.02em;
+  text-transform: none; opacity: 0.65; }
+.cont-head .cont-label { font-size: 8pt; white-space: nowrap; }
+
+/* While paginating, emptied groups/sections must take no space. */
+.group:not(:has(li)), .body > section:not(:has(li)) { display: none; }
+
+/* 3 ingredient columns, switched on by the fitter (fitInPage) when it saves space. */
+.sheet.ing3 .ingredients ul { column-count: 3; column-gap: 4mm; }
+
+/* When the recipe's own notes are printed, the ruled box continues under their "Notes" heading. */
+.site-notes + .notes-box > h2 { display: none; }

@@ -1,0 +1,2 @@
+/* Ingredients in three narrow columns. */
+.mod-ing-3col .ingredients ul { column-count: 3; column-gap: 4mm; }

@@ -1,0 +1,5 @@
+/* Full-width photo band under the header. */
+.mod-img-band .top { display: block; }
+.mod-img-band .photo { margin-top: 2.5mm; }
+.mod-img-band .photo img { width: 100%; height: clamp(22mm, var(--img), 70mm); border-radius: 0;
+  outline: none; border: 0.35mm solid #000; }

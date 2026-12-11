@@ -1,0 +1,5 @@
+/* Slab serif body: keeps a typewriter flavour but proportional and more compact. Typewriter labels. */
+@import url('../node_modules/@fontsource/zilla-slab/400.css');
+@import url('../node_modules/@fontsource/zilla-slab/600.css');
+@import url('../node_modules/@fontsource/zilla-slab/400-italic.css');
+.theme-vintage-slab { --body-font: 'Zilla Slab', serif; --body-scale: 1.05; --body-lh: 1.3; --amt-weight: 600; }

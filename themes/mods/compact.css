@@ -1,0 +1,15 @@
+/* Tightest: dense + smaller headings and title, steps run with minimal gaps. */
+.mod-compact { --body-lh: 1.2; --gap: 2mm; }
+.mod-compact .title { font-size: 19pt; margin: 0.8mm 0 1.4mm; }
+.mod-compact .kicker { font-size: 6.5pt; }
+.mod-compact .meta { padding-top: 0.8mm; font-size: 7.5pt; }
+.mod-compact h2 { font-size: 1.12em; margin-bottom: 0.5mm; }
+.mod-compact h2::after { border-top-width: 0.2mm; }
+.mod-compact h3 { margin-bottom: 0; font-size: 0.85em; }
+.mod-compact .group + .group { margin-top: 0.3em; }
+.mod-compact .ingredients li { padding: 0; }
+.mod-compact .method li { margin-bottom: 0.12em; padding-left: 1.6em; }
+.mod-compact .notes-box { margin-top: 2.5mm; }
+.mod-compact .source { padding-top: 1.2mm; font-size: 6pt; }
+.mod-compact .cont-head { padding-bottom: 1mm; }
+.mod-compact .cont-head .cont-title { font-size: 12pt; }

@@ -1,0 +1,5 @@
+/* No frame: thick rule under the header instead. */
+.mod-frame-none { padding: 8mm 9mm 6mm; }
+.mod-frame-none::before, .mod-frame-none::after { display: none; }
+.mod-frame-none .top { border-bottom: 0.7mm solid #000; padding-bottom: 2.5mm; }
+.mod-frame-none .meta { border-top: none; padding-top: 0; }

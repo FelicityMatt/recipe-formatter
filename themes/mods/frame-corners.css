@@ -1,0 +1,8 @@
+/* Corner brackets only. */
+.mod-frame-corners { padding: 9mm 9mm 6.5mm; }
+.mod-frame-corners::after { display: none; }
+.mod-frame-corners::before { inset: 4mm; border: none; background:
+  linear-gradient(#000,#000) left top / 9mm 0.4mm no-repeat, linear-gradient(#000,#000) left top / 0.4mm 9mm no-repeat,
+  linear-gradient(#000,#000) right top / 9mm 0.4mm no-repeat, linear-gradient(#000,#000) right top / 0.4mm 9mm no-repeat,
+  linear-gradient(#000,#000) left bottom / 9mm 0.4mm no-repeat, linear-gradient(#000,#000) left bottom / 0.4mm 9mm no-repeat,
+  linear-gradient(#000,#000) right bottom / 9mm 0.4mm no-repeat, linear-gradient(#000,#000) right bottom / 0.4mm 9mm no-repeat; }

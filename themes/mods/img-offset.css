@@ -1,0 +1,4 @@
+/* Square photo with a solid offset "print" shadow. */
+.mod-img-offset .photo { margin: 0 1.4mm 1.4mm 0; }
+.mod-img-offset .photo img { width: clamp(28mm, var(--img), 48mm); height: clamp(28mm, var(--img), 48mm); border-radius: 0;
+  outline: none; border: 0.35mm solid #000; box-shadow: 1.4mm 1.4mm 0 #000; }

@@ -1,0 +1,4 @@
+/* Lora: warm, sturdy book serif. Typewriter labels kept for character. */
+@import url('../node_modules/@fontsource-variable/lora/wght.css');
+@import url('../node_modules/@fontsource-variable/lora/wght-italic.css');
+.theme-vintage-lora { --body-font: 'Lora Variable', serif; --body-scale: 0.93; --body-lh: 1.38; --amt-weight: 600; }

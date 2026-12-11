@@ -1,0 +1,4 @@
+/* Snapshot: white border, thick bottom, slight tilt. */
+.mod-img-polaroid .photo { transform: rotate(-2.5deg); margin: 1.5mm 2mm 0 0; }
+.mod-img-polaroid .photo img { width: clamp(28mm, var(--img), 46mm); height: clamp(28mm, var(--img), 46mm); border-radius: 0;
+  outline: none; border: 0.25mm solid #000; padding: 1.8mm 1.8mm 6mm; background: #fff; }

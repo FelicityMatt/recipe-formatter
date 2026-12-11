@@ -1,0 +1,4 @@
+/* Keep the double frame, but pulled in toward the edge. */
+.mod-frame-tight { padding: 9mm 9mm 6.5mm; }
+.mod-frame-tight::before { inset: 3.5mm; }
+.mod-frame-tight::after { inset: 4.6mm; }

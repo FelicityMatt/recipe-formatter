@@ -1,0 +1,4 @@
+/* The original (pre-2026-12-11) frame spacing: frame 6mm in from the trim, wide padding. For comparisons. */
+.mod-frame-wide { padding: 14mm 13mm 9mm; }
+.mod-frame-wide::before { inset: 6mm; }
+.mod-frame-wide::after { inset: 7.2mm; }

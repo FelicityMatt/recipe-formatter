@@ -1,0 +1,2 @@
+/* Line spacing 1.25 (karla default is 1.36). */
+.mod-lh-125 { --body-lh: 1.25; }

@@ -1,0 +1,6 @@
+/* Method flows in two columns. */
+.mod-method-2col .method { column-count: 2; column-gap: 6mm; }
+.mod-method-2col .method h2 { column-span: all; }
+.mod-method-2col .method li { break-inside: avoid; }
+.mod-method-2col .method h3 { break-after: avoid; }
+.mod-method-2col .method .group { break-inside: auto; }

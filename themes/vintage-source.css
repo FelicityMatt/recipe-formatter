@@ -1,0 +1,6 @@
+/* Source Serif 4: very legible at small sizes (built for screens & print). Sans labels. */
+@import url('../node_modules/@fontsource-variable/source-serif-4/opsz.css');
+@import url('../node_modules/@fontsource-variable/source-serif-4/opsz-italic.css');
+@import url('../node_modules/@fontsource-variable/karla/index.css');
+.theme-vintage-source { --body-font: 'Source Serif 4 Variable', serif; --body-scale: 0.94; --body-lh: 1.36;
+  --label-font: 'Karla Variable', sans-serif; --label-track: 0.14em; --amt-weight: 650; }

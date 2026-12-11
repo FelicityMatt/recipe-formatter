@@ -1,0 +1,6 @@
+/* Ingredients in a left sidebar, method on the right. */
+.mod-sidebar .body { display: grid; grid-template-columns: 37% 1fr; column-gap: 5mm; }
+.mod-sidebar .ingredients { border-right: 0.25mm dashed #000; padding-right: 4mm; }
+.mod-sidebar .ingredients ul { column-count: 1; }
+.mod-sidebar .method { margin-top: 0; }
+.mod-sidebar .body > section:only-child { border-right: none; padding-right: 0; }

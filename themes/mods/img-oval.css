@@ -1,0 +1,2 @@
+/* Landscape oval, cameo style. */
+.mod-img-oval .photo img { height: clamp(26mm, var(--img), 44mm); width: calc(clamp(26mm, var(--img), 44mm) * 1.45); border-radius: 50%; }
