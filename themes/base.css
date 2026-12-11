@@ -29,8 +29,8 @@ ul, ol { list-style: none; }
 /* Filler: takes all leftover height; ruled for handwriting. */
 .notes-box { flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
              margin-top: var(--gap); }
-.notes-box .lines { flex: 1; background: repeating-linear-gradient(to bottom,
-  transparent 0, transparent calc(7.5mm - 0.25mm), #888 calc(7.5mm - 0.25mm), #888 7.5mm); }
+.notes-box .lines { flex: 1; background: linear-gradient(to bottom, transparent calc(100% - 0.55mm), #888 calc(100% - 0.55mm), #888 calc(100% - 0.3mm), transparent calc(100% - 0.3mm))
+    0 0 / 100% 7.5mm repeat-y; /* clear 0.3mm under each line, so no sliver shows above the box */ }
 .notes-box.empty { visibility: hidden; }
 
 .source { display: flex; gap: 4mm; justify-content: space-between; font-size: 6.5pt; line-height: 1.2;
