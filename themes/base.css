@@ -55,4 +55,5 @@ ul, ol { list-style: none; }
 .sheet.ing3 .ingredients ul { column-count: 3; column-gap: 4mm; }
 
 /* When the recipe's own notes are printed, the ruled box continues under their "Notes" heading. */
+.site-notes + .notes-box { margin-top: 0; }
 .site-notes + .notes-box > h2 { display: none; }
